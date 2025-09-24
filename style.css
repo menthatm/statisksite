@@ -1,0 +1,34 @@
+.category_list_container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+  gap: 12px; /* spacing between items */
+  padding: 16px;
+  background: #f3f3f3;
+}
+
+.category_list_container > div {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+.produktcontainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 50px;
+}
+.halskaede {
+  width: 70%;
+}
+
+.halskaedetext {
+  position: left;
+  left: 50;
+  top: 50;
+}

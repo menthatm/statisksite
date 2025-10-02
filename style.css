@@ -4,6 +4,7 @@
   gap: 12px; /* spacing between items */
   padding: 16px;
   background: #f3f3f3;
+  font-style: initial;
 }
 
 .category_list_container > div {
@@ -11,6 +12,7 @@
   border: 1px solid #ccc;
   padding: 10px;
   text-align: center;
+  position: relative;
 }
 
 img {
@@ -18,17 +20,34 @@ img {
   height: auto;
 }
 
-.produktcontainer {
+.produkt_container {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
   margin-top: 50px;
 }
-.halskaede {
-  width: 70%;
+.nypris {
+  visibility: hidden;
 }
 
-.halskaedetext {
-  position: left;
-  left: 50;
-  top: 50;
+.discount {
+  position: absolute;
+  bottom: 0%;
+  right: 0%;
+  background-color: lightgreen;
+  padding: 10px;
+  border-radius: 3%;
+  visibility: hidden;
+}
+.isOnSale {
+  visibility: visible;
+}
+
+.soldout {
+  visibility: hidden;
+}
+
+.isSoldOut {
+  visibility: visible;
+  color: red;
+  font-weight: bold;
 }
